@@ -6,6 +6,3 @@ int main() {
     cout << "samad" << endl;
     return 0;
 }
-
-
-
